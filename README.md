@@ -51,6 +51,6 @@ When an update says "success", I don't take its word for it. I also feed the tes
 ### A year of contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
-  <img src="assets/contributions-light.svg" width="846" alt="My GitHub contributions over the last year, drawn as columns and updated daily">
+  <source media="(max-width: 600px)" srcset="assets/contributions-tall.svg">
+  <img src="assets/contributions-wide.svg" width="846" alt="My GitHub contributions over the last year, one bar per week, updated daily">
 </picture>
