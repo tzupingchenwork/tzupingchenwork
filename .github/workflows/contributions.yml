@@ -1,0 +1,28 @@
+name: Update contribution chart
+
+on:
+  schedule:
+    - cron: '23 19 * * *' # 03:23 in Taipei
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: contributions
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - run: node scripts/contributions.mjs "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Commit if the chart changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am 'Update contribution chart'
+          git push
