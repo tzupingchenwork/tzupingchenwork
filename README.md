@@ -1,8 +1,6 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/intro-tall-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/intro-tall-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-wide-dark.svg">
-  <img src="assets/intro-wide-light.svg" width="846" alt="Andy Chen. Software engineer &amp; DevOps in Taiwan. I started in the browser and kept going until I hit hardware.">
+  <source media="(max-width: 600px)" srcset="assets/intro-tall.svg">
+  <img src="assets/intro-wide.svg" width="846" alt="Andy Chen. Software engineer &amp; DevOps in Taiwan. I started in the browser and kept going until I hit hardware.">
 </picture>
 
 <picture>
